@@ -1,136 +1,108 @@
-# Hi, I'm 李卓霖 👋
+<div align="center">
 
-> **用 Agent 协作体系把 AI 编程从"更快地写代码"变成"更少地犯错误"。**
-> *Building an Agent collaboration system — not just coding faster, but making fewer mistakes.*
+# Hi, I'm sol 👋
 
-[English](#english)
+### **构建严谨可信的 AI Agent 系统与高价值实用工具**
+**Architecting rigorous Agent systems, mobile-first intelligence, and creative tooling.**
 
----
+<p align="center">
+  <a href="https://github.com/2021291696/lzl-skill">
+    <img src="https://img.shields.io/badge/lzl--skill-Agent%20Skills-FF5722?style=for-the-badge&logo=awesomelists&logoColor=white" alt="lzl-skill" />
+  </a>
+  <a href="#-代表项目">
+    <img src="https://img.shields.io/badge/Featured-Projects-4CAF50?style=for-the-badge" alt="Featured Projects" />
+  </a>
+  <a href="#-工具矩阵">
+    <img src="https://img.shields.io/badge/Toolbox-Matrix-2196F3?style=for-the-badge" alt="Toolbox Matrix" />
+  </a>
+</p>
 
-## 🧠 Agent 协作体系
-
-```
-        ┌─────────────────────────────────┐
-        │         🧠 Reflection            │  独立项目
-        │  桌面复盘应用 · 观察自己的内心     │  Standalone
-        └─────────────────────────────────┘
-        ┌─────────────────────────────────┐
-        │       🔀 weaver-evolve           │  编排层
-        │  跨项目知识整理 · 全局同步· 自进化 │  Orchestration
-        └─────────────────────────────────┘
-   ┌──────────┬──────────┬──────────┬──────────┐
-   │ 🏗️      │ 🔍      │ 🩺      │ 🧹      │
-   │ boot-   │ skill-  │ debug-  │ file-   │  核心 Skill 层
-   │ strapper│optimizer│architect│ tidy    │  Core Skills
-   │ 创建     │ 优化     │ 复盘     │ 整理     │
-   ├──────────┴──────────┴──────────┴──────────┤
-   │              🧠 memory-keeper              │
-   │          记忆管理 · 跨会话底座              │
-   └───────────────────────────────────────────┘
-        ┌─────────────────────────────────┐
-        │       🌐 web-search-mcp          │  基础设施层
-        │   多后端搜索 MCP · AI 的联网能力   │  Infrastructure
-        └─────────────────────────────────┘
-```
-
-**每一层解决一个问题：**
-
-- **基础设施层** — AI 不能联网等于闭眼编程。`web-search-mcp` 给所有 skill 提供联网搜索能力，自动检测最优后端。
-- **核心 Skill 层** — 一个 Skill 的完整生命周期：创建(bootstrapper) → 持续优化(optimizer) → 事后复盘(debug-architect) → 整理归位(file-tidy)。底座 `memory-keeper` 保证跨会话记忆不丢失。*每个 Skill 都在帮助其他 Skill 变得更好。*
-- **编排层** — 当 Skill 多了之后，需要"整理 Skill 的 Skill"。`weaver-evolve` 定期做全局知识整理，让体系自我迭代。
-- **独立项目** — `Reflection` 跳出 coding，回到人本身：我们在想什么、我们为什么这样想。
-
-## 🏗️ 设计哲学
-
-**1. 长期复利 > 短期便利**
-
-每次决策问自己：三个月后回头看，是会庆幸还是会后悔？
-建一套规则让未来 100 次对话受益，而不是为今天的一次对话打补丁。
-
-**2. 系统化思考，而非脚本堆砌**
-
-不是"报错了修一下"，而是"为什么报错 → 如何不再报错 → 如何让其他 Skill 也不报这个错"。
-每个工具是体系中的一个节点，互相调用、互相强化。
-
-**3. 工具为人服务，不是反过来**
-
-AI 编程的终点不是"少写几行代码"。
-是"更少地犯错误"、"更清晰地思考"、"把时间留给真正重要的决策"。
-
-## 📦 核心项目
-
-### 🏗️ [skill-bootstrapper](https://github.com/2021291696/skill-bootstrapper)
-> Skill 创建编排器 — 从需求到 GitHub 发布全流程。
-
-**解决什么：** 想建一个新 Skill，但不知道从哪开始？bootstrapper 自动判断复杂度、选最优路径——简单走快速通道，复杂调 eval 迭代验证。
-
-**关键取舍：** 先查市场有没有现成的 → 避免重复造轮子。这是长期复利的第一道防线。
-
-### 🩺 [debug-architect](https://github.com/2021291696/debug-architect)
-> 调试建筑师 — 项目完成后扫描报错、分析根因、归档教训、生成预防规则。
-
-**解决什么：** 项目做到最后，各种报错散落在对话历史里没人总结。同一个坑反复踩。debug-architect 把碎片变成预防体系。
-
-**关键取舍：** 频率不等于重要。一个发生 10 次的拼写错误和一个发生 1 次的架构缺陷——后者优先级更高。所以用"诊断把握 × 长期复利"四象限分级，而不是按频率排序。
-
-### 🔍 [skill-optimizer](https://github.com/2021291696/skill-optimizer)
-> Skill 优化器 — 对话驱动的元技能，按置信度识别改进点。
-
-**解决什么：** Skill 用久了会腐烂：触发词不准、流程冗余、内容过时。optimizer 分析对话上下文，告诉你"这几个 Skill 应该改"，但必须通过长期复利滤网——改了三个月后不后悔。
-
-**关键取舍：** 不确定的不动。中等置信度的发现必须经过对抗验证——让另一个 Agent 从反面论证"这个修改真的必要吗？"确认后才推荐。
-
-### 🔀 [weaver-evolve](https://github.com/2021291696/weaver-evolve)
-> 编织者·自我迭代 — 跨项目记忆分层归位、全局配置审查、经验模式识别。
-
-**解决什么：** 当多个项目并行时，记忆会分散、配置会冲突、该沉淀的经验没沉淀。weaver 定期全局整理，把信息路由到正确的层级。
-
-**关键取舍：** 不做高频操作。定时使用而非每次对话触发——全局整理的价值在于"拉开距离看"。
-
-## 🛠️ 技术栈
-
-| 类别 | 技术 |
-|------|------|
-| **Agent 框架** | Claude Code, Agentica SDK |
-| **LLM** | Claude Opus 4.6, DeepSeek V4 |
-| **后端语言** | Python (FastAPI, LangChain), Node.js |
-| **工具链** | uv, npm, gh CLI, Git |
-| **数据** | PostgreSQL, SQLite, Obsidian |
-| **MCP** | 自建 MCP Server ×2 (web-search, excel) |
-
-## 📫 连接
-
-- **GitHub:** [@2021291696](https://github.com/2021291696)
-- **Email:** 2021291696@qq.com
+</div>
 
 ---
 
-## English
+## 🌟 代表项目
 
-# Hi, I'm Zhuolin Li 👋
+### 📱 1. [云开 Yunkai · 本地手机 AI Agent](https://github.com/2021291696/yunkai)
+> **能理解屏幕上下文、执行多步意图操作、具备长期记忆的端侧智能体。Android + HarmonyOS NEXT 双端原生实现，数据 100% 本地闭环。**
 
-> **Building an Agent collaboration system that turns AI coding from "write faster" into "make fewer mistakes."**
+<div align="center">
+  <img src="https://raw.githubusercontent.com/2021291696/yunkai/main/docs/screenshots/demo.gif" alt="云开真机操作演示" width="340px" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);" />
+  <p><em>▲ 悬浮球全场景唤起 · 屏幕控件结构化感知 · 计划卡预览与逐条确认执行</em></p>
+</div>
 
-### 🧠 The System
+* **全场景感知**：基于无障碍与系统服务实时解析屏幕内容，支持跨应用即时问答与交互。
+* **意图驱动操作**：自然语言转化为多步操作步骤，提供操作计划预览卡，经用户批准后精准执行。
+* **本地第一架构**：API Key、上下文与向量记忆全留在设备本地，兼顾智能化与数据隐私安全。
 
-My 8 repositories form a layered architecture:
+---
 
-- **Infrastructure:** `web-search-mcp` — multi-backend search so AI agents can reach the web
-- **Core Skills:** `skill-bootstrapper` (create) → `skill-optimizer` (improve) → `debug-architect` (learn from errors) → `file-tidy` (organize), all resting on `memory-keeper` (cross-session persistence)
-- **Orchestration:** `weaver-evolve` — the skill that tidies all skills, enabling self-evolution
-- **Standalone:** `Reflection` — a desktop app for introspection, because tools should serve the person, not the other way around
+### 🎬 2. [anything2video · 代码驱动的自动化视频生成引擎](https://github.com/2021291696/anything2video)
+> **输入文本主题或产品信息，自动完成脚本调研、分镜编排、TTS 旁白对齐与 Remotion 渲染，输出高质感动画视频。**
 
-### 🏗️ Design Philosophy
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/2021291696/anything2video">
+          <img src="https://raw.githubusercontent.com/2021291696/anything2video/main/samples/posters/mg-purple-sample.jpg" width="240" alt="夜航风格样片" /><br>
+          <b>夜航风格 · 动态样片</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/2021291696/anything2video">
+          <img src="https://raw.githubusercontent.com/2021291696/anything2video/main/samples/posters/chalk-sample.jpg" width="240" alt="黑板风格样片" /><br>
+          <b>黑板讲堂 · 讲解样片</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/2021291696/anything2video">
+          <img src="https://raw.githubusercontent.com/2021291696/anything2video/main/samples/posters/blueprint-sample.jpg" width="240" alt="蓝图风格样片" /><br>
+          <b>科技蓝图 · 质感样片</b>
+        </a>
+      </td>
+    </tr>
+  </table>
+  <p><em>▲ 内置 61 套视觉预设与镜头配方 · 结构化编排多 Agent 流程与可验证渲染产物</em></p>
+</div>
 
-1. **Long-term compounding over short-term convenience** — every decision passes the "will I regret this in 3 months?" test
-2. **Systems thinking over script piling** — build frameworks that prevent entire categories of problems
-3. **Tools serve humans** — the end goal of AI coding isn't fewer keystrokes, it's clearer thinking
+* **确定性生成流程**：将视频制作解耦为“分镜规范 + 代码动画组件 + 旁白音轨”，杜绝不可控的幻觉瑕疵。
+* **原生音频管线**：内置合规曲库、自动避让混音（Ducking）与毫秒级音画同步机制。
 
-### 🛠️ Stack
+---
 
-Claude Code · Agentica SDK · Claude Opus · DeepSeek · Python · FastAPI · LangChain · Node.js · PostgreSQL · Obsidian
+### 🔮 3. [high-confidence-mingli-skill · 高置信度命理分析伴侣](https://github.com/2021291696/high-confidence-mingli-skill)
+> **八字 / 紫微斗数 / 七政四余三盘交叉互验的命理对话系统。置信度门禁、斯多葛克制语风，支持 SKILL.md 通用 CLI。**
 
-### 📫 Contact
+<div align="center">
+  <img src="https://raw.githubusercontent.com/2021291696/fortune-observatory/main/apps/observatory/src/assets/observatory-hero-v1.png" alt="看运观测台" width="600px" style="border-radius: 10px;" />
+  <p><em>▲ 经典古籍算法建模 · 科学星历高精度推算 · 拒绝恐吓式解读与心理操纵</em></p>
+</div>
 
-- **GitHub:** [@2021291696](https://github.com/2021291696)
-- **Email:** 2021291696@qq.com
+* 配套开源网站：[看运观测台 (fortune-observatory)](https://github.com/2021291696/fortune-observatory)，集成高精度天体星历与多套主题视觉。
+
+---
+
+## 🧰 工具矩阵
+
+围绕开发效能、内容生产与质量保障沉淀的开箱即用工具库：
+
+| 应用场景 | 工具项目 | 核心能力 |
+|:---|:---|:---|
+| **代码与内容质量** | [🔍 logic-review](https://github.com/2021291696/logic-review) | 11 维代码 + 7 维内容清单化审查，双态证据约束，默认只审不修 |
+| **工作复盘与汇报** | [📝 worklog-alllog](https://github.com/2021291696/worklog-alllog) | 自动提炼多源会话与 Git 提交，生成规范周报、履历素材与管理汇报 |
+| **界面视觉现代化** | [✨ glassify](https://github.com/2021291696/glassify) | 前端项目快速风格重构，一键注入现代暗色通透的高级毛玻璃设计 |
+| **版本安全与推送** | [🛡️ agent-git-workflow](https://github.com/2021291696/agent-git-workflow-skills) | 严谨型 Git 工作流套件：精准留痕、防冲突推送与主干安全对齐 |
+| **知识整理与自进化** | [🧠 weaver-evolve](https://github.com/2021291696/weaver-evolve) | Agent 自进化 Skill 集群：总协调器协同即时记忆、目录归位与根因复盘三项子技能 |
+| **Agent 工具管理** | [📦 setup-tool](https://github.com/2021291696/setup-tool) | 智能工具安装管家：自动检测依赖、跨体系比较并验证工具可用性 |
+| **认知复盘应用** | [🧘 Reflection](https://github.com/2021291696/Reflection) | 桌面端复盘应用：结构化梳理心境与决策念头，专注长期认知沉淀 |
+
+👉 **获取全部技能的详细索引与安装命令：**
+### 🚀 [访问 lzl-skill 技能全家桶索引库 →](https://github.com/2021291696/lzl-skill)
+
+---
+
+## 📫 联络与交流
+
+* **GitHub:** [@2021291696](https://github.com/2021291696)
+* **Email:** 2021291696@qq.com
