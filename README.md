@@ -90,7 +90,7 @@
 | 应用场景 | 工具项目 | 核心能力 |
 |:---|:---|:---|
 | **代码与内容质量** | [🔍 logic-review](https://github.com/solplum/logic-review) | 11 维代码 + 7 维内容清单化审查，双态证据约束，默认只审不修 |
-| **工作复盘与汇报** | [📝 worklog-alllog](https://github.com/solplum/worklog-alllog) | 自动提炼多源会话与 Git 提交，生成规范周报、履历素材与管理汇报 |
+| **工作复盘与汇报** | [📝 log-skill](https://github.com/solplum/log-skill) | 周报整理、简历素材挖掘、代码变更备忘与交接表四合一工作流 |
 | **界面视觉现代化** | [✨ glassify](https://github.com/solplum/glassify) | 前端项目快速风格重构，一键注入现代暗色通透的高级毛玻璃设计 |
 | **版本安全与推送** | [🛡️ agent-git-workflow](https://github.com/solplum/agent-git-workflow-skills) | 严谨型 Git 工作流套件：精准留痕、防冲突推送与主干安全对齐 |
 | **知识整理与自进化** | [🧠 weaver-evolve](https://github.com/solplum/weaver-evolve) | Agent 自进化 Skill 集群：总协调器协同即时记忆、目录归位与根因复盘三项子技能 |
