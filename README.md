@@ -37,37 +37,57 @@
 
 ---
 
-### 🎬 2. [anything2video · 代码驱动的自动化视频生成引擎](https://github.com/solplum/anything2video)
-> **输入文本主题或产品信息，自动完成脚本调研、分镜编排、TTS 旁白对齐与 Remotion 渲染，输出高质感动画视频。**
+### 🎬 2. [anything2video v8.0 · 代码驱动的确定性视频引擎](https://github.com/solplum/anything2video)
+> **给出主题与风格，Agent 从零研究、撰稿并编写独立 Remotion 动画代码。6 大视觉世界 · 18 套正交风格（2D + Three.js 3D），支持零密钥 Studio 试看、免费 Edge-TTS、16:9/9:16 竖屏、2–5 分钟长片与按 beat 增量重渲。**
 
 <div align="center">
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/mg-purple-sample.jpg" width="240" alt="夜航风格样片" /><br>
-          <b>夜航风格 · 动态样片</b>
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/anatomy/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/anatomy.jpg" width="240" alt="结构解剖 3D" /><br>
+          <b>结构解剖 · Three.js 3D</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/chalk-sample.jpg" width="240" alt="黑板风格样片" /><br>
-          <b>黑板讲堂 · 讲解样片</b>
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/shadow-puppet/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/shadow-puppet.jpg" width="240" alt="皮影戏台" /><br>
+          <b>皮影戏台 · 东方戏影</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/blueprint-sample.jpg" width="240" alt="蓝图风格样片" /><br>
-          <b>科技蓝图 · 质感样片</b>
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/jojo/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/jojo.jpg" width="240" alt="硬派漫画" /><br>
+          <b>硬派漫画 · 漫游世界</b>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/chalkboard/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/chalkboard.jpg" width="240" alt="板书讲解" /><br>
+          <b>板书讲解 · 手造介质</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/archive-dossier/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/archive-dossier.jpg" width="240" alt="档案调查" /><br>
+          <b>档案调查 · 真实叙事</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/diorama/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/diorama.jpg" width="240" alt="微缩沙盘" /><br>
+          <b>微缩沙盘 · 3D / Blender</b>
         </a>
       </td>
     </tr>
   </table>
-  <p><em>▲ 内置 61 套视觉预设与镜头配方 · 结构化编排多 Agent 流程与可验证渲染产物</em></p>
+  <p><em>▲ 6 大视觉世界 × 18 套正交风格（全部 18 套随库附带 MP3 支持免 Key Remotion Studio 试看）</em></p>
 </div>
 
-* **确定性生成流程**：将视频制作解耦为“分镜规范 + 代码动画组件 + 旁白音轨”，杜绝不可控的幻觉瑕疵。
-* **原生音频管线**：内置合规曲库、自动避让混音（Ducking）与毫秒级音画同步机制。
+* **强默认零打扰，显式声明即解锁**：默认中文 / 16:9 / 45–60s / 纯程序画面 / 自动配乐直出成片；显式解锁 URL·PDF·GitHub·Markdown 多源采集、`9:16` 竖屏、2–5 分钟长片、真实素材/AI 生图、分镜确认与按 beat 局部增量重渲。
+* **轻底座 + 8 项硬门禁**：支持免 Key 免费 `Edge-TTS` 与可插拔云配音/干声对齐、静态节拍卡点与程序化 Foley 拟音，并通过响度/真峰值、可读性、丰富度与冷/暖帧逐像素确定性 8 项硬门禁。
 
 ---
 
