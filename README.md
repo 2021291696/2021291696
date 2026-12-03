@@ -1,19 +1,20 @@
 <div align="center">
 
-# Hi, I'm sol 👋
+# Hi, I'm sol
 
-### **构建严谨可信的 AI Agent 系统与高价值实用工具**
-**Architecting rigorous Agent systems, mobile-first intelligence, and creative tooling.**
+**开发本地优先的 AI Agent、代码视频工具和日常工程技能。**
+<br />
+Building local-first AI agents, code-driven video tools, and practical engineering skills.
 
 <p align="center">
   <a href="https://github.com/solplum/lzl-skill">
     <img src="https://img.shields.io/badge/lzl--skill-Agent%20Skills-FF5722?style=for-the-badge&logo=awesomelists&logoColor=white" alt="lzl-skill" />
   </a>
-  <a href="#-代表项目">
+  <a href="#代表项目">
     <img src="https://img.shields.io/badge/Featured-Projects-4CAF50?style=for-the-badge" alt="Featured Projects" />
   </a>
-  <a href="#-工具矩阵">
-    <img src="https://img.shields.io/badge/Toolbox-Matrix-2196F3?style=for-the-badge" alt="Toolbox Matrix" />
+  <a href="#更多工具">
+    <img src="https://img.shields.io/badge/More-Tools-2196F3?style=for-the-badge" alt="More Tools" />
   </a>
 </p>
 
@@ -21,24 +22,28 @@
 
 ---
 
-## 🌟 代表项目
+## 代表项目
 
-### 📱 1. [云开 Yunkai · 本地手机 AI Agent](https://github.com/solplum/yunkai)
-> **能理解屏幕上下文、执行多步意图操作、具备长期记忆的端侧智能体。Android + HarmonyOS NEXT 双端原生实现，数据 100% 本地闭环。**
+### 1. [云开 Yunkai · 本地手机 AI Agent](https://github.com/solplum/yunkai)
+
+> 运行在手机本地的 AI 助手，提供 Android 和 HarmonyOS NEXT 双端原生实现。能读取当前屏幕内容、拆解多步操作并保存长期记忆，数据全部留在设备本地。
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/solplum/yunkai/main/docs/screenshots/demo.gif" alt="云开真机操作演示" width="340px" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);" />
-  <p><em>▲ 悬浮球全场景唤起 · 屏幕控件结构化感知 · 计划卡预览与逐条确认执行</em></p>
+  <p><em>悬浮球唤起，读取屏幕控件结构，先展示操作计划卡再逐条确认执行。</em></p>
 </div>
 
-* **全场景感知**：基于无障碍与系统服务实时解析屏幕内容，支持跨应用即时问答与交互。
-* **意图驱动操作**：自然语言转化为多步操作步骤，提供操作计划预览卡，经用户批准后精准执行。
-* **本地第一架构**：API Key、上下文与向量记忆全留在设备本地，兼顾智能化与数据隐私安全。
+以下是云开在真机上的主要能力。
+
+- **读懂屏幕再回答。** 通过无障碍与系统服务读取当前页面内容，支持跨应用提问与操作。
+- **先看计划再动手。** 把自然语言拆成多步操作并展示计划预览卡，经你批准后再逐步执行。
+- **数据留在设备本地。** API Key、上下文和向量记忆都保存在手机本地。
 
 ---
 
-### 🎬 2. [anything2video v8.0 · 代码驱动的确定性视频引擎](https://github.com/solplum/anything2video)
-> **给出主题与风格，Agent 从零研究、撰稿并编写独立 Remotion 动画代码。6 大视觉世界 · 18 套正交风格（2D + Three.js 3D），支持零密钥 Studio 试看、免费 Edge-TTS、16:9/9:16 竖屏、2–5 分钟长片与按 beat 增量重渲。**
+### 2. [anything2video v8.0 · 用代码把主题做成定制动画视频](https://github.com/solplum/anything2video)
+
+> 给它一个主题、网页、PDF 或代码仓库，再选一种视觉风格，AI Agent 会先查阅资料并写稿，再用 Remotion 编写专属画面代码，导出带旁白、拟音、配乐和字幕的 30 fps MP4 视频。
 
 <div align="center">
   <table>
@@ -58,7 +63,7 @@
       <td align="center">
         <a href="https://github.com/solplum/anything2video/blob/main/styles/jojo/STYLE.md">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/jojo.jpg" width="240" alt="硬派漫画" /><br>
-          <b>硬派漫画 · 漫游世界</b>
+          <b>硬派漫画 · 漫画与游戏</b>
         </a>
       </td>
     </tr>
@@ -72,57 +77,61 @@
       <td align="center">
         <a href="https://github.com/solplum/anything2video/blob/main/styles/archive-dossier/STYLE.md">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/archive-dossier.jpg" width="240" alt="档案调查" /><br>
-          <b>档案调查 · 真实叙事</b>
+          <b>档案调查 · 真实档案</b>
         </a>
       </td>
       <td align="center">
         <a href="https://github.com/solplum/anything2video/blob/main/styles/diorama/STYLE.md">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/diorama.jpg" width="240" alt="微缩沙盘" /><br>
-          <b>微缩沙盘 · 3D / Blender</b>
+          <b>微缩沙盘 · 3D 与 Blender</b>
         </a>
       </td>
     </tr>
   </table>
-  <p><em>▲ 6 大视觉世界 × 18 套正交风格（全部 18 套随库附带 MP3 支持免 Key Remotion Studio 试看）</em></p>
+  <p><em>6 个视觉世界共 18 种风格，全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
 </div>
 
-* **强默认零打扰，显式声明即解锁**：默认中文 / 16:9 / 45–60s / 纯程序画面 / 自动配乐直出成片；显式解锁 URL·PDF·GitHub·Markdown 多源采集、`9:16` 竖屏、2–5 分钟长片、真实素材/AI 生图、分镜确认与按 beat 局部增量重渲。
-* **轻底座 + 8 项硬门禁**：支持免 Key 免费 `Edge-TTS` 与可插拔云配音/干声对齐、静态节拍卡点与程序化 Foley 拟音，并通过响度/真峰值、可读性、丰富度与冷/暖帧逐像素确定性 8 项硬门禁。
+从输入素材到成片导出，anything2video 提供完整的本地制作流程。
+
+- **给主题就能出片，给资料能做深。** 只说一句话和风格名，默认输出 45 到 60 秒中文 16:9 横屏成片。需要时可导入网页、PDF、Markdown、GitHub 仓库、真实截图或自带干声录音，也能制作 9:16 竖屏和 2 到 5 分钟长视频。
+- **画面由代码绘制，字清图准。** 每部片按稿件单独编写 Remotion 场景代码，手写风格按真实笔顺书写，3D 风格通过 Three.js 精确运动，避免幻灯片套模板和普通 AI 视频常见的文字乱码、画面闪烁。
+- **出片前自动体检，返工不用整片重渲。** 导出后自动检查音画同步、音量不爆音、黑屏静音、屏幕字号与停留可读时间、字幕防遮挡、画面节奏和帧一致性。需要把控画面时可先审分镜，后期改词也能只重渲改动的段落。
+- **免 API Key 试看，免费配音上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 18 部示范片。制作自己的视频默认使用联网免费的 Edge TTS 和随库自带的可商用配乐，详见 [上手指南](https://github.com/solplum/anything2video/blob/main/docs/getting-started.md) 和 [技术契约](https://github.com/solplum/anything2video/blob/main/TECHNIQUE.md)。
 
 ---
 
-### 🔮 3. [high-confidence-mingli-skill · 高置信度命理分析伴侣](https://github.com/solplum/high-confidence-mingli-skill)
-> **八字 / 紫微斗数 / 七政四余三盘交叉互验的命理对话系统。置信度门禁、斯多葛克制语风，支持 SKILL.md 通用 CLI。**
+### 3. [high-confidence-mingli-skill · 三盘交叉命理分析技能](https://github.com/solplum/high-confidence-mingli-skill)
+
+> 用八字、紫微斗数和七政四余三套盘面交叉核对的命理对话技能。输出附带置信度约束，采用克制语气，支持通用 `SKILL.md` 规范。
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/solplum/fortune-observatory/main/apps/observatory/src/assets/observatory-hero-v1.png" alt="看运观测台" width="600px" style="border-radius: 10px;" />
-  <p><em>▲ 经典古籍算法建模 · 科学星历高精度推算 · 拒绝恐吓式解读与心理操纵</em></p>
+  <p><em>结合古籍原典与高精度天文星历排盘，不做恐吓式解读。</em></p>
 </div>
 
-* 配套开源网站：[看运观测台 (fortune-observatory)](https://github.com/solplum/fortune-observatory)，集成高精度天体星历与多套主题视觉。
+配套开源网站为 [看运观测台 (fortune-observatory)](https://github.com/solplum/fortune-observatory)，集成高精度天文星历排盘与多套视觉主题。
 
 ---
 
-## 🧰 工具矩阵
+## 更多工具
 
-围绕开发效能、内容生产与质量保障沉淀的开箱即用工具库：
+下面这些开源工具覆盖代码审查、工作整理、界面改造和日常复盘。
 
-| 应用场景 | 工具项目 | 核心能力 |
-|:---|:---|:---|
-| **代码与内容质量** | [🔍 logic-review](https://github.com/solplum/logic-review) | 11 维代码 + 7 维内容清单化审查，双态证据约束，默认只审不修 |
-| **工作复盘与汇报** | [📝 log-skill](https://github.com/solplum/log-skill) | 周报整理、简历素材挖掘、代码变更备忘与交接表四合一工作流 |
-| **界面视觉现代化** | [✨ glassify](https://github.com/solplum/glassify) | 前端项目快速风格重构，一键注入现代暗色通透的高级毛玻璃设计 |
-| **版本安全与推送** | [🛡️ agent-git-workflow](https://github.com/solplum/agent-git-workflow-skills) | 严谨型 Git 工作流套件：精准留痕、防冲突推送与主干安全对齐 |
-| **知识整理与自进化** | [🧠 weaver-evolve](https://github.com/solplum/weaver-evolve) | Agent 自进化 Skill 集群：总协调器协同即时记忆、目录归位与根因复盘三项子技能 |
-| **Agent 工具管理** | [📦 setup-tool](https://github.com/solplum/setup-tool) | 智能工具安装管家：自动检测依赖、跨体系比较并验证工具可用性 |
-| **认知复盘应用** | [🧘 Reflection](https://github.com/solplum/Reflection) | 桌面端复盘应用：结构化梳理心境与决策念头，专注长期认知沉淀 |
+| 应用场景 | 项目 | 做什么 |
+| :--- | :--- | :--- |
+| 代码与内容审查 | [logic-review](https://github.com/solplum/logic-review) | 按 11 项代码维度和 7 项内容维度做清单化审查，默认只查问题不擅自改代码 |
+| 工作复盘与汇报 | [log-skill](https://github.com/solplum/log-skill) | 把日常记录整理成周报、简历素材、Git 变更备忘和交接表 |
+| 前端界面改版 | [glassify](https://github.com/solplum/glassify) | 把已有 CSS、Tailwind 或 Flutter 项目改造成暗色通透的毛玻璃界面 |
+| Git 工作流 | [agent-git-workflow](https://github.com/solplum/agent-git-workflow-skills) | 提供本地改动留痕、防冲突推送和主干对齐规则，避免误推主干 |
+| 知识整理与复盘 | [weaver-evolve](https://github.com/solplum/weaver-evolve) | 协调记忆记录、目录整理和错误复盘三项子技能，持续维护 Agent 知识 |
+| 工具安装与核验 | [setup-tool](https://github.com/solplum/setup-tool) | 自动检测环境依赖、比较并安装所需工具，验证可用性并输出说明 |
+| 个人决策复盘 | [Reflection](https://github.com/solplum/Reflection) | 桌面端复盘应用，用来梳理心境并记录重要决策背后的思考 |
 
-👉 **获取全部技能的详细索引与安装命令：**
-### 🚀 [访问 lzl-skill 技能全家桶索引库 →](https://github.com/solplum/lzl-skill)
+以上项目连同表现主义作图 `lzl-canvas`、项目决策顾问、架构诊断和测试方案设计等全部技能，都汇总在 [solplum/lzl-skill](https://github.com/solplum/lzl-skill)，内含分类索引和安装步骤。
 
 ---
 
-## 📫 联络与交流
+## 联系
 
-* **GitHub:** [@solplum](https://github.com/solplum)
-* **Email:** 2021291696@qq.com
+- GitHub: [@solplum](https://github.com/solplum)
+- Email: 2021291696@qq.com
