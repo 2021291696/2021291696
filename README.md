@@ -41,17 +41,37 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
 
 ---
 
-### 2. [anything2video v8.0 · 用代码把主题做成定制动画视频](https://github.com/solplum/anything2video)
+### 2. [anything2video v9 · 用代码把主题与故事做成定制动画和漫剧视频](https://github.com/solplum/anything2video)
 
-> 给它一个主题、网页、PDF 或代码仓库，再选一种视觉风格，AI Agent 会先查阅资料并写稿，再用 Remotion 编写专属画面代码，导出带旁白、拟音、配乐和字幕的 30 fps MP4 视频。
+> 升级为「科普解释 + 故事/小说漫剧双引擎」：给它一个主题、小说梗概、网页、PDF 或代码仓库，可指定风格或由 `a2v cast` 自动选角，AI Agent 会查资料写稿并用 Remotion 编写专属画面代码，导出带旁白、拟音、配乐和字幕的 30 fps MP4 视频。
 
 <div align="center">
   <table>
     <tr>
       <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/silhouette-cinema/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/silhouette-cinema.jpg" width="240" alt="光影剪影剧场" /><br>
+          <b>光影剪影剧场 · 故事剧场</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/sci-fi-chronicle/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/sci-fi-chronicle.jpg" width="240" alt="星海文明推演" /><br>
+          <b>星海文明推演 · 科幻叙事</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/storybook-life/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/storybook-life.jpg" width="240" alt="现实绘本故事" /><br>
+          <b>现实绘本故事 · 温情绘本</b>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
         <a href="https://github.com/solplum/anything2video/blob/main/styles/anatomy/STYLE.md">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/anatomy.jpg" width="240" alt="结构解剖 3D" /><br>
-          <b>结构解剖 · Three.js 3D</b>
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/anatomy.jpg" width="240" alt="精密结构拆解" /><br>
+          <b>精密结构拆解 · Three.js 3D</b>
         </a>
       </td>
       <td align="center">
@@ -61,42 +81,22 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/jojo/STYLE.md">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/jojo.jpg" width="240" alt="硬派漫画" /><br>
-          <b>硬派漫画 · 漫画与游戏</b>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/chalkboard/STYLE.md">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/chalkboard.jpg" width="240" alt="板书讲解" /><br>
-          <b>板书讲解 · 手造介质</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/archive-dossier/STYLE.md">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/archive-dossier.jpg" width="240" alt="档案调查" /><br>
-          <b>档案调查 · 真实档案</b>
-        </a>
-      </td>
-      <td align="center">
         <a href="https://github.com/solplum/anything2video/blob/main/styles/diorama/STYLE.md">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/diorama.jpg" width="240" alt="微缩沙盘" /><br>
-          <b>微缩沙盘 · 3D 与 Blender</b>
+          <b>微缩沙盘 · 3D 与剪纸戏台</b>
         </a>
       </td>
     </tr>
   </table>
-  <p><em>6 个视觉世界共 18 种风格，全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
+  <p><em>8 个视觉世界共 19 种风格（覆盖科普拆解与故事漫剧双引擎），全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
 </div>
 
 从输入素材到成片导出，anything2video 提供完整的本地制作流程。
 
-- **给主题就能出片，给资料能做深。** 只说一句话和风格名，默认输出 45 到 60 秒中文 16:9 横屏成片。需要时可导入网页、PDF、Markdown、GitHub 仓库、真实截图或自带干声录音，也能制作 9:16 竖屏和 2 到 5 分钟长视频。
-- **画面由代码绘制，字清图准。** 每部片按稿件单独编写 Remotion 场景代码，手写风格按真实笔顺书写，3D 风格通过 Three.js 精确运动，避免幻灯片套模板和普通 AI 视频常见的文字乱码、画面闪烁。
-- **出片前自动体检，返工不用整片重渲。** 导出后自动检查音画同步、音量不爆音、黑屏静音、屏幕字号与停留可读时间、字幕防遮挡、画面节奏和帧一致性。需要把控画面时可先审分镜，后期改词也能只重渲改动的段落。
-- **免 API Key 试看，免费配音上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 18 部示范片。制作自己的视频默认使用联网免费的 Edge TTS 和随库自带的可商用配乐，详见 [上手指南](https://github.com/solplum/anything2video/blob/main/docs/getting-started.md) 和 [技术契约](https://github.com/solplum/anything2video/blob/main/TECHNIQUE.md)。
+- **双引擎题材自动选角，给主题或资料都能出片。** 支持科普原理解析、技术文档导读与人物传记、硬科幻、现实成长、系统流网文漫剧。省略 `--style` 时由 `a2v cast` 按选题自动匹配最佳视觉风格，也支持导入网页、PDF、Markdown、GitHub 仓库、分层立绘或自带干声，输出 16:9 横屏或 9:16 竖屏成片。
+- **共享叙事底座 + 纯代码绘景，字清图准。** 内置时空编年章、实时成长/对抗数值 HUD、剧情简报条与分幕调色板；除 3 套新纯代码叙事风格外，`pixel-rpg` 扩展了人生模拟器/系统流模式，`diorama` 新增 3D 立体剪纸戏台，`guofeng` / `archival-parallax` 支持水墨 2.5D 角色 PV 混合模式，避免模板幻灯片和普通 AI 视频常见的文字乱码、画面闪烁。
+- **9 项出片前自动验收，局部改词不用重渲整片。** 导出后自动检查音画同步、响度不爆音、黑屏静音、死帧与静态停顿（Gate 9）、屏幕字号与可读时长、字幕防遮挡及帧一致性。支持先审分镜，后期改词可增量重渲改动段落。
+- **免 API Key 试看，免费配音与静默分段混音上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 19 部示范片；出片支持免费 Edge TTS、`--tts none` 静默字幕成片与 `bgmCues` 分段 BGM 混音，详见 [上手指南](https://github.com/solplum/anything2video/blob/main/docs/getting-started.md) 和 [技术契约](https://github.com/solplum/anything2video/blob/main/TECHNIQUE.md)。
 
 ---
 
