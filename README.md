@@ -81,22 +81,22 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/diorama/STYLE.md">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/diorama.jpg" width="240" alt="微缩沙盘" /><br>
-          <b>微缩沙盘 · 3D 与剪纸戏台</b>
+        <a href="https://github.com/solplum/anything2video/blob/main/styles/popup-book/STYLE.md">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/popup-book.jpg" width="240" alt="手工立体书" /><br>
+          <b>手工立体书 · Three.js 折纸剧场</b>
         </a>
       </td>
     </tr>
   </table>
-  <p><em>8 个视觉世界共 19 种风格（覆盖科普拆解与故事漫剧双引擎），全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
+  <p><em>8 个视觉世界共 20 种风格（覆盖科普拆解与故事漫剧双引擎），全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
 </div>
 
 从输入素材到成片导出，anything2video 提供完整的本地制作流程。
 
 - **双引擎题材自动选角，给主题或资料都能出片。** 支持科普原理解析、技术文档导读与人物传记、硬科幻、现实成长、系统流网文漫剧。省略 `--style` 时由 `a2v cast` 按选题自动匹配最佳视觉风格，也支持导入网页、PDF、Markdown、GitHub 仓库、分层立绘或自带干声，输出 16:9 横屏或 9:16 竖屏成片。
-- **共享叙事底座 + 纯代码绘景，字清图准。** 内置时空编年章、实时成长/对抗数值 HUD、剧情简报条与分幕调色板；除 3 套新纯代码叙事风格外，`pixel-rpg` 扩展了人生模拟器/系统流模式，`diorama` 新增 3D 立体剪纸戏台，`guofeng` / `archival-parallax` 支持水墨 2.5D 角色 PV 混合模式，避免模板幻灯片和普通 AI 视频常见的文字乱码、画面闪烁。
+- **共享叙事底座 + 纯代码绘景，字清图准。** 内置时空编年章、实时成长/对抗数值 HUD、剧情简报条、故事运动学/多机位语法与分幕调色板；除 3 套新纯代码叙事风格外，新增独立第 20 种风格 `popup-book`（手工立体书），`diorama` 聚焦微缩沙盘，`pixel-rpg` 扩展人生模拟器/系统流模式，`guofeng` / `archival-parallax` 支持水墨 2.5D 角色 PV 混合模式，避免模板幻灯片和普通 AI 视频常见的文字乱码、画面闪烁。
 - **9 项出片前自动验收，局部改词不用重渲整片。** 导出后自动检查音画同步、响度不爆音、黑屏静音、死帧与静态停顿（Gate 9）、屏幕字号与可读时长、字幕防遮挡及帧一致性。支持先审分镜，后期改词可增量重渲改动段落。
-- **免 API Key 试看，免费配音与静默分段混音上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 19 部示范片；出片支持免费 Edge TTS、`--tts none` 静默字幕成片与 `bgmCues` 分段 BGM 混音，详见 [上手指南](https://github.com/solplum/anything2video/blob/main/docs/getting-started.md) 和 [技术契约](https://github.com/solplum/anything2video/blob/main/TECHNIQUE.md)。
+- **免 API Key 试看，免费配音与静默分段混音上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 20 部示范片；出片支持免费 Edge TTS、`--tts none` 静默字幕成片与 `bgmCues` 分段 BGM 混音，详见 [上手指南](https://github.com/solplum/anything2video/blob/main/docs/getting-started.md) 和 [技术契约](https://github.com/solplum/anything2video/blob/main/TECHNIQUE.md)。
 
 ---
 
