@@ -49,54 +49,54 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/silhouette-cinema/STYLE.md">
+        <a href="https://github.com/solplum/anything2video/blob/main/template/src/styles/epoch-gallery/index.ts">
+          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/epoch-gallery.jpg" width="240" alt="策展展廊" /><br>
+          <b>策展展廊 · 全屏视觉叙事</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/solplum/anything2video/blob/main/template/src/styles/silhouette-cinema/index.ts">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/silhouette-cinema.jpg" width="240" alt="光影剪影剧场" /><br>
           <b>光影剪影剧场 · 故事剧场</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/sci-fi-chronicle/STYLE.md">
+        <a href="https://github.com/solplum/anything2video/blob/main/template/src/styles/sci-fi-chronicle/index.ts">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/sci-fi-chronicle.jpg" width="240" alt="星海文明推演" /><br>
           <b>星海文明推演 · 科幻叙事</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/storybook-life/STYLE.md">
-          <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/storybook-life.jpg" width="240" alt="现实绘本故事" /><br>
-          <b>现实绘本故事 · 温情绘本</b>
         </a>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/anatomy/STYLE.md">
+        <a href="https://github.com/solplum/anything2video/blob/main/template/src/styles/anatomy/index.ts">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/anatomy.jpg" width="240" alt="精密结构拆解" /><br>
           <b>精密结构拆解 · Three.js 3D</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/shadow-puppet/STYLE.md">
+        <a href="https://github.com/solplum/anything2video/blob/main/template/src/styles/shadow-puppet/index.ts">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/shadow-puppet.jpg" width="240" alt="皮影戏台" /><br>
           <b>皮影戏台 · 东方戏影</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/solplum/anything2video/blob/main/styles/popup-book/STYLE.md">
+        <a href="https://github.com/solplum/anything2video/blob/main/template/src/styles/popup-book/index.ts">
           <img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/posters/popup-book.jpg" width="240" alt="手工立体书" /><br>
           <b>手工立体书 · Three.js 折纸剧场</b>
         </a>
       </td>
     </tr>
   </table>
-  <p><em>8 个视觉世界共 20 种风格（覆盖科普拆解与故事漫剧双引擎），全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
+  <p><em>8 个视觉世界共 21 种风格（覆盖科普拆解、全屏策展叙事与故事漫剧双引擎），全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
 </div>
 
 从输入素材到成片导出，anything2video 提供完整的本地制作流程。
 
-- **双引擎题材自动选角，给主题或资料都能出片。** 支持科普原理解析、技术文档导读与人物传记、硬科幻、现实成长、系统流网文漫剧。省略 `--style` 时由 `a2v cast` 按选题自动匹配最佳视觉风格，也支持导入网页、PDF、Markdown、GitHub 仓库、分层立绘或自带干声，输出 16:9 横屏或 9:16 竖屏成片。
-- **共享叙事底座 + 纯代码绘景，字清图准。** 内置时空编年章、实时成长/对抗数值 HUD、剧情简报条、故事运动学/多机位语法与分幕调色板；除 3 套新纯代码叙事风格外，新增独立第 20 种风格 `popup-book`（手工立体书），`diorama` 聚焦微缩沙盘，`pixel-rpg` 扩展人生模拟器/系统流模式，`guofeng` / `archival-parallax` 支持水墨 2.5D 角色 PV 混合模式，避免模板幻灯片和普通 AI 视频常见的文字乱码、画面闪烁。
+- **双引擎题材自动选角 + 声明式呈现/声音契约。** 支持科普原理解析、技术文档导读与人物传记、硬科幻、现实成长、系统流网文漫剧；通过声明式 `StyleContract` 按风格媒介特性声明全屏无底部字幕带（`subtitleMode: 'none'`）、无旁白视觉叙事（`visual-only`）与跨画框门户变装（`PortalWindow`）。省略 `--style` 时由 `a2v cast` 自动匹配最佳画风，输出 16:9 横屏或 9:16 竖屏成片。
+- **共享叙事底座 + 旗舰策展展廊，字清图准。** 内置时空编年章、实时成长/对抗数值 HUD、剧情简报条、故事运动学/多机位语法与分幕调色板；新增第 21 种旗舰风格 `epoch-gallery`（策展展廊：连续展墙长卷、过框实时变装与位置触发互动）、独立三维手工立体书 `popup-book`，以及 `pixel-rpg` 人生模拟器与 `guofeng`/`archival-parallax` 2.5D 混合模式。
 - **9 项出片前自动验收，局部改词不用重渲整片。** 导出后自动检查音画同步、响度不爆音、黑屏静音、死帧与静态停顿（Gate 9）、屏幕字号与可读时长、字幕防遮挡及帧一致性。支持先审分镜，后期改词可增量重渲改动段落。
-- **免 API Key 试看，免费配音与静默分段混音上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 20 部示范片；出片支持免费 Edge TTS、`--tts none` 静默字幕成片与 `bgmCues` 分段 BGM 混音，详见 [上手指南](https://github.com/solplum/anything2video/blob/main/docs/getting-started.md) 和 [技术契约](https://github.com/solplum/anything2video/blob/main/TECHNIQUE.md)。
+- **免 API Key 试看，免费配音与按节拍分时代配乐上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 21 部示范片；出片支持免费 Edge TTS、`--tts none` 全屏无旁白/静默成片、`beat-segments` 分时代配乐交叉淡化（含同动机程序化多时代合成）与 `--music <segments.json>` 分段混音，详见 [Skill 入口](https://github.com/solplum/anything2video/blob/main/SKILL.md)、[Agent 指令](https://github.com/solplum/anything2video/blob/main/AGENTS.md) 与 `node scripts/a2v.mjs schema`。
 
 ---
 
